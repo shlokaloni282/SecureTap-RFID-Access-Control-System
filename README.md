@@ -349,16 +349,4 @@ The repository includes the project stages:
 
 The included Stage 1 PDF is the Turnitin-style plagiarism report for the stage 1 document. It reports 9% overall similarity in the extracted report.
 
-## Project Information
-
-- **Project title:** Secure RFID-Based Access Control System
-- **Repository/project name:** SecureTap
-- **Course:** Internet of Things
-- **Course code:** ECCR1702
-- **Semester:** VII
-- **Department:** Electronics and Computer Science
-- **Author:** Shloka S. Loni
-- **Enrollment:** 23UF18321EC031
-- **Guide:** Ms. Saeeda Chimthanawala
-
 The project aligns with Sustainable Development Goal 16 (Peace, Justice and Strong Institutions), particularly controlled access and accountable access records.
